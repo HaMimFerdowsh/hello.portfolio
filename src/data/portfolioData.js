@@ -10,8 +10,8 @@ export const PROFILE = {
   phone: '+880 1767-447610',
   github: 'https://github.com/HaMimFerdowsh',
   linkedin: 'https://www.linkedin.com/in/ha-mim-ferdowsh/',
-  cvUrl: '/Md_Ha-Mim_Ferdowsh_CV.pdf',
-  portraitUrl: '/images/portrait.jpg',
+  cvUrl: `${import.meta.env.BASE_URL}Md_Ha-Mim_Ferdowsh_CV.pdf`,
+  portraitUrl: `${import.meta.env.BASE_URL}images/portrait.jpg`,
   typingLines: [
     '# i build APIs and dashboards',
     '# i connect FastAPI backends to React UIs',
@@ -51,7 +51,7 @@ export const PROJECTS = [
     summary:
       'Reviews small code snippets for beginners with severity, line number, bilingual (English + Bangla) explanations, suggested fixes and debugging questions.',
     tags: ['FastAPI', 'React', 'Python', 'REST API'],
-    screenshot: '/images/bug-hunter.png',
+    screenshot: `${import.meta.env.BASE_URL}images/bug-hunter.png`,
     liveUrl: 'https://bughunter-pi.vercel.app/',
     sources: [
       {
@@ -84,7 +84,7 @@ export const PROJECTS = [
     summary:
       'Predicts whether a factory machine is likely to fail by analysing live sensor data, with explainable AI agents that diagnose and plan the repair.',
     tags: ['FastAPI', 'LangGraph', 'React', 'Vite', 'RAG', 'WebSocket'],
-    screenshot: '/images/factory-brain.png',
+    screenshot: `${import.meta.env.BASE_URL}images/factory-brain.png`,
     liveUrl: 'https://silver-kitten-ae4724.netlify.app/',
     sources: [
       {
