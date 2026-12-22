@@ -10,7 +10,7 @@ export const PROFILE = {
   phone: '+880 1767-447610',
   github: 'https://github.com/HaMimFerdowsh',
   linkedin: 'https://www.linkedin.com/in/ha-mim-ferdowsh/',
-  cvUrl: `${import.meta.env.BASE_URL}Md_Ha-Mim_Ferdowsh_CV.pdf`,
+  cvUrl: `${import.meta.env.BASE_URL}Ha-Mim%20Ferdowsh.pdf`,
   portraitUrl: `${import.meta.env.BASE_URL}images/portrait.jpg`,
   typingLines: [
     '# i build APIs and dashboards',

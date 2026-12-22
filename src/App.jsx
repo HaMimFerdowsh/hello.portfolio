@@ -177,7 +177,7 @@ export default function App() {
 
                 <a
                   href={PROFILE.cvUrl}
-                  download="Md_Ha-Mim_Ferdowsh_CV.pdf"
+                  download="Ha-Mim Ferdowsh.pdf"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-[#161A22] px-6 py-3 font-sans text-sm font-medium text-slate-200 transition hover:border-[#F5B83D]/60 hover:text-[#F5B83D]"
                 >
                   <Download className="h-4 w-4" />
